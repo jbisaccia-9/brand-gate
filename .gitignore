@@ -8,3 +8,4 @@ __pycache__/
 # pre-push guard banned-term list (never ships)
 .guard/
 out/
+*.egg-info/
